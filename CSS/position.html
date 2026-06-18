@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POSITION</title>
+</head>
+    <style>
+        body{
+            height: 200vh;
+        }
+        .navbar{
+            position: sticky;
+            top: 0;
+            font-size: xx-large;
+        }
+        .ad{
+            position: fixed;
+           
+           }
+        .container{
+            font-size:small;
+            border: 2px double red;
+            position: static;
+            margin: 20px;
+            margin-top: 20px;
+            margin-bottom: 25px;
+            margin-left: 30px;
+            margin-right: 15px;
+        }
+        .child{
+            position: absolute;
+            margin-top: 20px;
+            margin-left: 80px;
+            border: 2px dotted gold;
+        }
+    </style>
+<body>
+    <div class="navbar">NAVBAR</div>
+    <div class="ad">AD</div>
+    <div class="container">
+       <h1>Relative</h1>
+       <div class="child">
+        <h1>ABSOLUTE</h1>
+       </div>
+       </div>    
+</body>
+</html>

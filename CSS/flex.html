@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLEX</title>
+</head>
+<style>
+    .container{
+        background-color: aqua;
+        display: block;
+        width: 200px;
+    }
+    .inline{
+        background-color: black;
+        color: antiquewhite;
+        display: inline;
+        width: 100px;
+    }
+    .inlineblock{
+        background-color: red;
+        display: inline-block;
+        width: 100px;
+    }
+    p{
+        display: inline-flex;
+    }
+    .navbar{
+            position: sticky;
+            display: flex;
+            list-style: none;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background-color: brown;
+            border-top-right-radius: 50px;
+            border-top-left-radius: 50px;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+    }
+    .list{
+        list-style: none;
+        
+    }
+    .link{
+        text-decoration: none;
+        color: blue;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 15px;
+        padding-right: 20px;
+        margin-top: 0px;
+        margin-bottom: 20px;
+        margin-left: 15px;
+        margin-right: 15px;
+        background-color: aqua;
+        border-radius: 10px;
+        border-top-left-radius: 18px;
+        border-bottom-right-radius: 18px;   
+        border-top-right-radius: 18px;
+        border-bottom-left-radius: 18px;
+    }
+    nav{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body{
+        height: 200vh;
+    }
+</style>
+<body>
+        <nav>
+            <ul class="navbar">
+                <li class="list"><a href="" class="link">HOME</a><link rel="stylesheet" href="../Navigation/home.html"></li>
+                <li class="list"><a href="" class="link">ABOUT</a><link rel="stylesheet" href="../Navigation/about.html"></li>
+                <li class="list"><a href="" class="link">SERVICE</a><link rel="stylesheet" href="../Navigation/service.html"></li>
+                <li class="list"><a href="" class="link">CONTACT</a><link rel="stylesheet" href="../Navigation/contact.html"></li>
+            </ul>
+        </nav>
+        <br><br>
+         <p class="container">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        </p>
+        <p class="inline">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        </p>
+        <p class="inlineblock">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        </p>
+        <br><br>
+</body>
+</html>
